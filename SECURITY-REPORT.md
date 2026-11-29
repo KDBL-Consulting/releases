@@ -1,4 +1,4 @@
-# Container security scan — 2026-11-28
+# Container security scan — 2026-11-29
 
 Scanned every image the published Helm chart `kdbl` **0.1.66** references on
 `ghcr.io/kdbl-consulting` — the release tag `0.1.66` plus the chart's pinned
@@ -15,7 +15,7 @@ infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 | `kdbl-tunneld` | `0.1.66` | 0 / 0 | 2 / 33 | 109 | 97 |
 | `kdbl-ui` | `0.1.66` | 0 / 0 | 1 / 91 | 141 | 127 |
 | `kdbl-valkey` | `0.1.66` | 0 / 0 | 0 / 50 | 71 | 76 |
-| `kdbl-worker` | `0.1.66` | 0 / 3 | 1 / 104 | 191 | 124 |
+| `kdbl-worker` | `0.1.66` | 0 / 3 | 1 / 104 | 199 | 124 |
 | `kdoc2-extractor` | `0.1.66` | 0 / 0 | 0 / 52 | 85 | 81 |
 | `kdoc2-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 30 | 14 |
 | `kgraph-enricher` | `0.1.66` | 0 / 0 | 0 / 53 | 85 | 84 |
@@ -28,7 +28,7 @@ infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 | `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 0 / 72 | 115 | 165 |
 | `unlimited-ocr-extractor-cuda` | `0.1.66` | 0 / 0 | 3 / 1 | 56 | 18 |
 | `vlm-ocr-extractor` | `0.1.66` | 0 / 1 | 1 / 67 | 106 | 115 |
-| **Total** | | **0 / 23** | **11 / 1290** | **4023** | **2400** |
+| **Total** | | **0 / 23** | **11 / 1290** | **4031** | **2400** |
 
 **Actionable (fixed version available — rebuild to clear): 0 critical, 11 high.**
 
