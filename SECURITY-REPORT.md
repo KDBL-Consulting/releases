@@ -1,4 +1,4 @@
-# Container security scan — 2026-11-30
+# Container security scan — 2026-12-02
 
 Scanned every image the published Helm chart `kdbl` **0.1.66** references on
 `ghcr.io/kdbl-consulting` — the release tag `0.1.66` plus the chart's pinned
@@ -8,31 +8,31 @@ infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 
 | Image | Tag | Critical (fix / no-fix) | High (fix / no-fix) | Medium | Low |
 | --- | --- | --- | --- | --- | --- |
-| `cloud-extract-extractor` | `0.1.66` | 0 / 1 | 0 / 66 | 105 | 115 |
-| `kdbl-nginx` | `0.1.66` | 0 / 1 | 0 / 70 | 133 | 182 |
-| `kdbl-oracle-client` | `0.1.66` | 0 / 0 | 2 / 32 | 105 | 91 |
-| `kdbl-pgbouncer` | `0.1.66` | 0 / 0 | 0 / 60 | 89 | 91 |
-| `kdbl-tunneld` | `0.1.66` | 0 / 0 | 3 / 32 | 112 | 97 |
-| `kdbl-ui` | `0.1.66` | 0 / 0 | 2 / 90 | 144 | 127 |
-| `kdbl-valkey` | `0.1.66` | 0 / 0 | 0 / 50 | 71 | 76 |
-| `kdbl-worker` | `0.1.66` | 0 / 3 | 2 / 103 | 202 | 124 |
-| `kdoc2-extractor` | `0.1.66` | 0 / 0 | 0 / 52 | 85 | 81 |
-| `kdoc2-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 30 | 14 |
-| `kgraph-enricher` | `0.1.66` | 0 / 0 | 0 / 53 | 85 | 84 |
-| `kgraph-enricher-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 42 | 7 |
-| `klex-extractor` | `0.1.66` | 0 / 1 | 0 / 83 | 157 | 207 |
-| `kmedia-extractor` | `0.1.66` | 0 / 15 | 2 / 418 | 1408 | 653 |
-| `kmedia-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 866 | 42 |
-| `kvec-embedder` | `0.1.66` | 0 / 0 | 2 / 32 | 111 | 97 |
-| `kvec-embedder-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 30 | 14 |
-| `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 0 / 71 | 117 | 165 |
-| `unlimited-ocr-extractor-cuda` | `0.1.66` | 0 / 0 | 3 / 1 | 56 | 18 |
-| `vlm-ocr-extractor` | `0.1.66` | 0 / 1 | 1 / 66 | 105 | 115 |
-| **Total** | | **0 / 23** | **17 / 1279** | **4053** | **2400** |
+| `cloud-extract-extractor` | `0.1.66` | 0 / 1 | 0 / 66 | 114 | 118 |
+| `kdbl-nginx` | `0.1.66` | 0 / 1 | 0 / 69 | 141 | 185 |
+| `kdbl-oracle-client` | `0.1.66` | 0 / 0 | 2 / 32 | 111 | 91 |
+| `kdbl-pgbouncer` | `0.1.66` | 0 / 0 | 0 / 60 | 90 | 94 |
+| `kdbl-tunneld` | `0.1.66` | 0 / 0 | 3 / 32 | 118 | 97 |
+| `kdbl-ui` | `0.1.66` | 0 / 0 | 2 / 90 | 150 | 127 |
+| `kdbl-valkey` | `0.1.66` | 0 / 0 | 0 / 50 | 73 | 78 |
+| `kdbl-worker` | `0.1.66` | 0 / 3 | 2 / 103 | 212 | 124 |
+| `kdoc2-extractor` | `0.1.66` | 0 / 0 | 0 / 52 | 86 | 84 |
+| `kdoc2-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 47 | 14 |
+| `kgraph-enricher` | `0.1.66` | 0 / 0 | 0 / 53 | 86 | 87 |
+| `kgraph-enricher-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 96 | 7 |
+| `klex-extractor` | `0.1.66` | 0 / 1 | 0 / 82 | 167 | 210 |
+| `kmedia-extractor` | `0.1.66` | 0 / 15 | 2 / 461 | 1413 | 653 |
+| `kmedia-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 923 | 43 |
+| `kvec-embedder` | `0.1.66` | 0 / 0 | 2 / 32 | 117 | 97 |
+| `kvec-embedder-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 47 | 14 |
+| `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 0 / 71 | 127 | 168 |
+| `unlimited-ocr-extractor-cuda` | `0.1.66` | 0 / 0 | 3 / 1 | 115 | 18 |
+| `vlm-ocr-extractor` | `0.1.66` | 0 / 1 | 1 / 66 | 116 | 118 |
+| **Total** | | **0 / 23** | **17 / 1320** | **4349** | **2427** |
 
 **Actionable (fixed version available — rebuild to clear): 0 critical, 17 high.**
 
-No upstream fix yet: 23 critical, 1279 high (tracked; re-review at expiry).
+No upstream fix yet: 23 critical, 1320 high (tracked; re-review at expiry).
 
 <details><summary>Image digests (what was scanned)</summary>
 
@@ -55,7 +55,7 @@ No upstream fix yet: 23 critical, 1279 high (tracked; re-review at expiry).
 | `kmedia-extractor:0.1.66` | `sha256:25d965c3cc18` | 20261126.14261 | debian 12.15 |
 | `kvec-embedder-cuda:0.1.66` | `sha256:13974c965c2d` | 20261125.13810 | ubuntu 24.04 |
 | `kvec-embedder:0.1.66` | `sha256:3719c858a3c6` | 20261127.14294 | debian 12.15 |
-| `postgres-textsearch:18-pgvector-debian` | `sha256:8cdc48b8bb06` | 18-pgvector-debian.20261126.14258 | debian 13.8 |
+| `postgres-textsearch:18-pgvector-debian` | `sha256:f010862452e0` | 18-pgvector-debian.20261130.15952 | debian 13.8 |
 | `unlimited-ocr-extractor-cuda:0.1.66` | `sha256:7c562bb984cc` | 20261122.13098 | ubuntu 24.04 |
 | `vlm-ocr-extractor:0.1.66` | `sha256:3e680913794e` |  | debian 13.8 |
 
