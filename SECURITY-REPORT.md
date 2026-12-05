@@ -1,4 +1,4 @@
-# Container security scan — 2026-12-04
+# Container security scan — 2026-12-05
 
 Scanned every image the published Helm chart `kdbl` **0.1.66** references on
 `ghcr.io/kdbl-consulting` — the release tag `0.1.66` plus the chart's pinned
@@ -17,22 +17,22 @@ infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 | `kdbl-valkey` | `0.1.66` | 0 / 0 | 4 / 46 | 73 | 80 |
 | `kdbl-worker` | `0.1.66` | 0 / 3 | 2 / 91 | 214 | 134 |
 | `kdoc2-extractor` | `0.1.66` | 0 / 0 | 6 / 46 | 86 | 87 |
-| `kdoc2-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 53 | 14 |
+| `kdoc2-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 77 | 14 |
 | `kgraph-enricher` | `0.1.66` | 0 / 0 | 6 / 47 | 86 | 90 |
-| `kgraph-enricher-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 102 | 7 |
+| `kgraph-enricher-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 120 | 7 |
 | `klex-extractor` | `0.1.66` | 0 / 1 | 6 / 77 | 167 | 213 |
-| `kmedia-extractor` | `0.1.66` | 0 / 15 | 4 / 543 | 1438 | 664 |
-| `kmedia-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 930 | 43 |
+| `kmedia-extractor` | `0.1.66` | 0 / 17 | 4 / 543 | 1449 | 654 |
+| `kmedia-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 960 | 40 |
 | `kvec-embedder` | `0.1.66` | 0 / 0 | 2 / 16 | 115 | 107 |
-| `kvec-embedder-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 53 | 14 |
+| `kvec-embedder-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 71 | 14 |
 | `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 6 / 65 | 127 | 171 |
-| `unlimited-ocr-extractor-cuda` | `0.1.66` | 0 / 0 | 3 / 1 | 121 | 18 |
+| `unlimited-ocr-extractor-cuda` | `0.1.66` | 0 / 0 | 3 / 1 | 139 | 18 |
 | `vlm-ocr-extractor` | `0.1.66` | 0 / 1 | 7 / 61 | 114 | 123 |
-| **Total** | | **0 / 23** | **71 / 1278** | **4396** | **2514** |
+| **Total** | | **0 / 25** | **71 / 1278** | **4515** | **2501** |
 
 **Actionable (fixed version available — rebuild to clear): 0 critical, 71 high.**
 
-No upstream fix yet: 23 critical, 1278 high (tracked; re-review at expiry).
+No upstream fix yet: 25 critical, 1278 high (tracked; re-review at expiry).
 
 <details><summary>Image digests (what was scanned)</summary>
 
