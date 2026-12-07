@@ -1,4 +1,4 @@
-# Container security scan — 2026-12-06
+# Container security scan — 2026-12-07
 
 Scanned every image the published Helm chart `kdbl` **0.1.66** references on
 `ghcr.io/kdbl-consulting` — the release tag `0.1.66` plus the chart's pinned
@@ -13,13 +13,13 @@ infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 | `kdbl-oracle-client` | `0.1.66` | 0 / 0 | 2 / 16 | 111 | 99 |
 | `kdbl-pgbouncer` | `0.1.66` | 0 / 0 | 6 / 54 | 95 | 97 |
 | `kdbl-tunneld` | `0.1.66` | 0 / 0 | 3 / 16 | 118 | 107 |
-| `kdbl-ui` | `0.1.66` | 0 / 0 | 2 / 74 | 150 | 137 |
+| `kdbl-ui` | `0.1.66` | 0 / 0 | 2 / 74 | 152 | 137 |
 | `kdbl-valkey` | `0.1.66` | 0 / 0 | 4 / 46 | 75 | 80 |
-| `kdbl-worker` | `0.1.66` | 0 / 3 | 2 / 95 | 220 | 134 |
+| `kdbl-worker` | `0.1.66` | 0 / 3 | 2 / 95 | 228 | 134 |
 | `kdoc2-extractor` | `0.1.66` | 0 / 0 | 6 / 46 | 88 | 87 |
 | `kdoc2-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 83 | 14 |
 | `kgraph-enricher` | `0.1.66` | 0 / 0 | 6 / 47 | 88 | 90 |
-| `kgraph-enricher-cuda` | `0.1.66` | scan failed | scan failed | – | – |
+| `kgraph-enricher-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 132 | 33 |
 | `klex-extractor` | `0.1.66` | 0 / 1 | 6 / 77 | 173 | 213 |
 | `kmedia-extractor` | `0.1.66` | 0 / 17 | 4 / 543 | 1462 | 654 |
 | `kmedia-extractor-cuda` | `0.1.66` | 0 / 0 | 0 / 0 | 975 | 40 |
@@ -28,13 +28,11 @@ infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 | `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 6 / 65 | 135 | 171 |
 | `unlimited-ocr-extractor-cuda` | `0.1.66` | 0 / 0 | 3 / 1 | 157 | 44 |
 | `vlm-ocr-extractor` | `0.1.66` | 0 / 1 | 7 / 61 | 120 | 123 |
-| **Total** | | **0 / 25** | **71 / 1282** | **4510** | **2520** |
+| **Total** | | **0 / 25** | **71 / 1282** | **4652** | **2553** |
 
 **Actionable (fixed version available — rebuild to clear): 0 critical, 71 high.**
 
 No upstream fix yet: 25 critical, 1282 high (tracked; re-review at expiry).
-
-> **1 image(s) could not be scanned** (kgraph-enricher-cuda) — see the workflow run. Their rows are excluded from the totals.
 
 <details><summary>Image digests (what was scanned)</summary>
 
@@ -50,6 +48,7 @@ No upstream fix yet: 25 critical, 1282 high (tracked; re-review at expiry).
 | `kdbl-worker:0.1.66` | `sha256:702b808146a4` | 20261127.14291 | debian 12.15 |
 | `kdoc2-extractor-cuda:0.1.66` | `sha256:dd9709e4a5a0` | 20261126.14262 | ubuntu 24.04 |
 | `kdoc2-extractor:0.1.66` | `sha256:de048b61c881` | 20261126.14262 | debian 13.8 |
+| `kgraph-enricher-cuda:0.1.66` | `sha256:115968bdaa06` | 20261126.14260 | ubuntu 24.04 |
 | `kgraph-enricher:0.1.66` | `sha256:05e2e3469c16` | 20261126.14260 | debian 13.8 |
 | `klex-extractor:0.1.66` | `sha256:06a0fc125633` | 20261126.14263 | debian 13.8 |
 | `kmedia-extractor-cuda:0.1.66` | `sha256:35a7fc3c9987` | 20261121.13093 | ubuntu 24.04 |
