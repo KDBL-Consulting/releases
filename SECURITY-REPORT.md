@@ -1,4 +1,4 @@
-# Container security scan — 2026-12-09
+# Container security scan — 2026-12-10
 
 Scanned every image the published Helm chart `kdbl` **0.1.67** references on
 `ghcr.io/kdbl-consulting` — the release tag `0.1.67` plus the chart's pinned
@@ -13,7 +13,7 @@ infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 | `kdbl-oracle-client` | `0.1.67` | 0 / 0 | 10 / 8 | 110 | 99 |
 | `kdbl-pgbouncer` | `0.1.67` | 0 / 0 | 2 / 50 | 76 | 82 |
 | `kdbl-tunneld` | `0.1.67` | 0 / 0 | 11 / 8 | 117 | 107 |
-| `kdbl-ui` | `0.1.67` | 0 / 0 | 10 / 66 | 149 | 137 |
+| `kdbl-ui` | `0.1.67` | 0 / 0 | 10 / 66 | 161 | 137 |
 | `kdbl-valkey` | `0.1.67` | 0 / 0 | 2 / 46 | 64 | 70 |
 | `kdbl-worker` | `0.1.67` | 0 / 3 | 11 / 87 | 233 | 134 |
 | `kdoc2-extractor` | `0.1.67` | 0 / 0 | 2 / 46 | 71 | 72 |
@@ -21,14 +21,14 @@ infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 | `kgraph-enricher` | `0.1.67` | 0 / 0 | 2 / 47 | 71 | 75 |
 | `kgraph-enricher-cuda` | `0.1.67` | 0 / 0 | 2 / 0 | 82 | 33 |
 | `klex-extractor` | `0.1.67` | 0 / 1 | 2 / 77 | 158 | 199 |
-| `kmedia-extractor` | `0.1.67` | 0 / 17 | 11 / 544 | 1464 | 654 |
-| `kmedia-extractor-cuda` | `0.1.67` | 0 / 0 | 3 / 0 | 850 | 35 |
+| `kmedia-extractor` | `0.1.67` | 0 / 17 | 11 / 544 | 1468 | 654 |
+| `kmedia-extractor-cuda` | `0.1.67` | 0 / 0 | 3 / 0 | 854 | 35 |
 | `kvec-embedder` | `0.1.67` | 0 / 0 | 10 / 8 | 116 | 107 |
 | `kvec-embedder-cuda` | `0.1.67` | 0 / 0 | 2 / 0 | 51 | 14 |
 | `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 4 / 65 | 118 | 156 |
 | `unlimited-ocr-extractor-cuda` | `0.1.67` | 0 / 0 | 5 / 1 | 94 | 41 |
 | `vlm-ocr-extractor` | `0.1.67` | 0 / 1 | 2 / 61 | 105 | 106 |
-| **Total** | | **0 / 25** | **97 / 1239** | **4221** | **2416** |
+| **Total** | | **0 / 25** | **97 / 1239** | **4241** | **2416** |
 
 **Actionable (fixed version available — rebuild to clear): 0 critical, 97 high.**
 
