@@ -1,63 +1,63 @@
-# Container security scan — 2026-12-18
+# Container security scan — 2026-12-19
 
-Scanned every image the published Helm chart `kdbl` **0.1.68** references on
-`ghcr.io/kdbl-consulting` — the release tag `0.1.68` plus the chart's pinned
+Scanned every image the published Helm chart `kdbl` **0.1.69** references on
+`ghcr.io/kdbl-consulting` — the release tag `0.1.69` plus the chart's pinned
 infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 **actionable** (a fixed version exists) from **no-fix** (no upstream patch yet).
 3 accepted CVE(s) are excluded — see [`.trivyignore.yaml`](.trivyignore.yaml).
 
 | Image | Tag | Critical (fix / no-fix) | High (fix / no-fix) | Medium | Low |
 | --- | --- | --- | --- | --- | --- |
-| `cloud-extract-extractor` | `0.1.68` | 0 / 1 | 2 / 63 | 105 | 104 |
-| `kdbl-nginx` | `0.1.68` | 0 / 1 | 2 / 70 | 160 | 187 |
-| `kdbl-oracle-client` | `0.1.68` | 0 / 1 | 2 / 9 | 100 | 89 |
-| `kdbl-pgbouncer` | `0.1.68` | 0 / 0 | 2 / 52 | 98 | 78 |
-| `kdbl-tunneld` | `0.1.68` | 0 / 1 | 11 / 9 | 107 | 97 |
-| `kdbl-ui` | `0.1.68` | 0 / 1 | 2 / 71 | 171 | 127 |
-| `kdbl-valkey` | `0.1.68` | 0 / 0 | 2 / 48 | 65 | 66 |
-| `kdbl-worker` | `0.1.68` | 0 / 4 | 18 / 104 | 303 | 124 |
-| `kdoc2-extractor` | `0.1.68` | 0 / 0 | 2 / 48 | 72 | 68 |
-| `kdoc2-extractor-cuda` | `0.1.68` | 0 / 0 | 2 / 0 | 56 | 14 |
-| `kgraph-enricher` | `0.1.68` | 0 / 0 | 2 / 49 | 72 | 71 |
-| `kgraph-enricher-cuda` | `0.1.68` | 0 / 0 | 2 / 0 | 147 | 33 |
-| `klex-extractor` | `0.1.68` | 0 / 1 | 2 / 83 | 189 | 204 |
-| `kmedia-extractor` | `0.1.68` | 0 / 18 | 2 / 549 | 1570 | 658 |
-| `kmedia-extractor-cuda` | `0.1.68` | 0 / 0 | 2 / 0 | 882 | 34 |
-| `kvec-embedder` | `0.1.68` | 0 / 1 | 2 / 9 | 106 | 97 |
-| `kvec-embedder-cuda` | `0.1.68` | 0 / 0 | 2 / 0 | 50 | 14 |
-| `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 2 / 71 | 153 | 150 |
-| `unlimited-ocr-extractor-cuda` | `0.1.68` | 0 / 0 | 5 / 1 | 161 | 41 |
-| `vlm-ocr-extractor` | `0.1.68` | 0 / 1 | 2 / 63 | 105 | 104 |
-| **Total** | | **0 / 31** | **68 / 1299** | **4672** | **2360** |
+| `cloud-extract-extractor` | `0.1.69` | 0 / 1 | 0 / 65 | 111 | 104 |
+| `kdbl-nginx` | `0.1.69` | 0 / 1 | 0 / 72 | 170 | 187 |
+| `kdbl-oracle-client` | `0.1.69` | 0 / 1 | 0 / 9 | 104 | 89 |
+| `kdbl-pgbouncer` | `0.1.69` | 0 / 0 | 0 / 54 | 104 | 78 |
+| `kdbl-tunneld` | `0.1.69` | 0 / 1 | 0 / 9 | 110 | 97 |
+| `kdbl-ui` | `0.1.69` | 0 / 1 | 0 / 71 | 179 | 127 |
+| `kdbl-valkey` | `0.1.69` | 0 / 0 | 0 / 50 | 71 | 66 |
+| `kdbl-worker` | `0.1.69` | 0 / 4 | 0 / 108 | 307 | 124 |
+| `kdoc2-extractor` | `0.1.69` | 0 / 0 | 0 / 50 | 78 | 68 |
+| `kdoc2-extractor-cuda` | `0.1.69` | 0 / 0 | 0 / 0 | 45 | 14 |
+| `kgraph-enricher` | `0.1.69` | 0 / 0 | 0 / 51 | 78 | 71 |
+| `kgraph-enricher-cuda` | `0.1.69` | 0 / 0 | 0 / 0 | 58 | 8 |
+| `klex-extractor` | `0.1.69` | 0 / 1 | 0 / 85 | 199 | 204 |
+| `kmedia-extractor` | `0.1.69` | 0 / 18 | 0 / 549 | 1578 | 658 |
+| `kmedia-extractor-cuda` | `0.1.69` | 0 / 0 | 0 / 0 | 882 | 33 |
+| `kvec-embedder` | `0.1.69` | 0 / 1 | 0 / 9 | 110 | 97 |
+| `kvec-embedder-cuda` | `0.1.69` | 0 / 0 | 0 / 0 | 40 | 14 |
+| `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 0 / 73 | 167 | 150 |
+| `unlimited-ocr-extractor-cuda` | `0.1.69` | 0 / 0 | 5 / 1 | 160 | 41 |
+| `vlm-ocr-extractor` | `0.1.69` | 0 / 1 | 2 / 65 | 111 | 104 |
+| **Total** | | **0 / 31** | **7 / 1321** | **4662** | **2334** |
 
-**Actionable (fixed version available — rebuild to clear): 0 critical, 68 high.**
+**Actionable (fixed version available — rebuild to clear): 0 critical, 7 high.**
 
-No upstream fix yet: 31 critical, 1299 high (tracked; re-review at expiry).
+No upstream fix yet: 31 critical, 1321 high (tracked; re-review at expiry).
 
 <details><summary>Image digests (what was scanned)</summary>
 
 | Image | Digest | Build | Base OS |
 | --- | --- | --- | --- |
-| `cloud-extract-extractor:0.1.68` | `sha256:c69f8976cc82` |  | debian 13.8 |
-| `kdbl-nginx:0.1.68` | `sha256:87bd1192551f` | 1.30.6 | debian 13.8 |
-| `kdbl-oracle-client:0.1.68` | `sha256:2faf5f08cf68` | 20261211.19083 | debian 12.15 |
-| `kdbl-pgbouncer:0.1.68` | `sha256:afdf4ad62061` |  | debian 13.8 |
-| `kdbl-tunneld:0.1.68` | `sha256:60dfbecfca5c` | 20261211.19065 | debian 12.15 |
-| `kdbl-ui:0.1.68` | `sha256:20ec072c283a` | 20261211.19080 | debian 12.15 |
-| `kdbl-valkey:0.1.68` | `sha256:bc61d768f723` |  | debian 13.8 |
-| `kdbl-worker:0.1.68` | `sha256:5a3a02e1f8f8` | 20261211.19099 | debian 12.15 |
-| `kdoc2-extractor-cuda:0.1.68` | `sha256:41444a25492e` | 20261209.18661 | ubuntu 24.04 |
-| `kdoc2-extractor:0.1.68` | `sha256:9ec53388813d` | 20261209.18661 | debian 13.8 |
-| `kgraph-enricher-cuda:0.1.68` | `sha256:01e6b8df372d` | 20261208.18117 | ubuntu 24.04 |
-| `kgraph-enricher:0.1.68` | `sha256:b667b7571f99` | 20261208.18117 | debian 13.8 |
-| `klex-extractor:0.1.68` | `sha256:53cc94a6d13d` | 20261209.18660 | debian 13.8 |
-| `kmedia-extractor-cuda:0.1.68` | `sha256:af4eebba5649` | 20261209.18662 | ubuntu 24.04 |
-| `kmedia-extractor:0.1.68` | `sha256:045a5d383460` | 20261209.18663 | debian 12.15 |
-| `kvec-embedder-cuda:0.1.68` | `sha256:301272dfe21d` | 20261209.18658 | ubuntu 24.04 |
-| `kvec-embedder:0.1.68` | `sha256:7ba8beeaf157` | 20261209.18658 | debian 12.15 |
-| `postgres-textsearch:18-pgvector-debian` | `sha256:58f835ba8b14` | 18-pgvector-debian.20261211.19081 | debian 13.8 |
-| `unlimited-ocr-extractor-cuda:0.1.68` | `sha256:18442014e2b9` | 20261209.18666 | ubuntu 24.04 |
-| `vlm-ocr-extractor:0.1.68` | `sha256:f18e08866295` |  | debian 13.8 |
+| `cloud-extract-extractor:0.1.69` | `sha256:1e010c74331d` |  | debian 13.8 |
+| `kdbl-nginx:0.1.69` | `sha256:547ad4a1ce61` | 1.30.6 | debian 13.8 |
+| `kdbl-oracle-client:0.1.69` | `sha256:5642b7d7eb77` | 20261218.20137 | debian 12.15 |
+| `kdbl-pgbouncer:0.1.69` | `sha256:6a5021134d2a` |  | debian 13.8 |
+| `kdbl-tunneld:0.1.69` | `sha256:d24622026510` | 20261218.20129 | debian 12.15 |
+| `kdbl-ui:0.1.69` | `sha256:8795e6d5e083` | 20261218.20121 | debian 12.15 |
+| `kdbl-valkey:0.1.69` | `sha256:f493733b726d` |  | debian 13.8 |
+| `kdbl-worker:0.1.69` | `sha256:e68e657e876f` | 20261218.20128 | debian 12.15 |
+| `kdoc2-extractor-cuda:0.1.69` | `sha256:c7b221dc56ef` | 20261218.20132 | ubuntu 24.04 |
+| `kdoc2-extractor:0.1.69` | `sha256:2242d19f0602` | 20261218.20132 | debian 13.8 |
+| `kgraph-enricher-cuda:0.1.69` | `sha256:56287e181032` | 20261218.20135 | ubuntu 24.04 |
+| `kgraph-enricher:0.1.69` | `sha256:7cb4403078da` | 20261218.20135 | debian 13.8 |
+| `klex-extractor:0.1.69` | `sha256:bd24ad834652` | 20261218.20131 | debian 13.8 |
+| `kmedia-extractor-cuda:0.1.69` | `sha256:2caaf7c06abd` | 20261218.20139 | ubuntu 24.04 |
+| `kmedia-extractor:0.1.69` | `sha256:4685ac2860d1` | 20261218.20134 | debian 12.15 |
+| `kvec-embedder-cuda:0.1.69` | `sha256:a478f054e1f2` | 20261218.20133 | ubuntu 24.04 |
+| `kvec-embedder:0.1.69` | `sha256:a32bf62cbd1d` | 20261218.20133 | debian 12.15 |
+| `postgres-textsearch:18-pgvector-debian` | `sha256:7214cfa50f38` | 18-pgvector-debian.20261216.19488 | debian 13.8 |
+| `unlimited-ocr-extractor-cuda:0.1.69` | `sha256:c814261b59e2` | 20261214.19248 | ubuntu 24.04 |
+| `vlm-ocr-extractor:0.1.69` | `sha256:c77b98f2185c` |  | debian 13.8 |
 
 </details>
 
