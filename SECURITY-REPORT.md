@@ -1,4 +1,4 @@
-# Container security scan — 2026-12-26
+# Container security scan — 2026-12-27
 
 Scanned every image the published Helm chart `kdbl` **0.1.69** references on
 `ghcr.io/kdbl-consulting` — the release tag `0.1.69` plus the chart's pinned
