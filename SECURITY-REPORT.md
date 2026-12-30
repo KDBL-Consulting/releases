@@ -1,4 +1,4 @@
-# Container security scan — 2026-12-29
+# Container security scan — 2026-12-30
 
 Scanned every image the published Helm chart `kdbl` **0.1.70** references on
 `ghcr.io/kdbl-consulting` — the release tag `0.1.70` plus the chart's pinned
@@ -8,27 +8,27 @@ infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 
 | Image | Tag | Critical (fix / no-fix) | High (fix / no-fix) | Medium | Low |
 | --- | --- | --- | --- | --- | --- |
-| `cloud-extract-extractor` | `0.1.70` | 0 / 0 | 0 / 53 | 86 | 72 |
-| `kdbl-nginx` | `0.1.70` | 0 / 1 | 0 / 82 | 173 | 191 |
+| `cloud-extract-extractor` | `0.1.70` | 0 / 0 | 0 / 53 | 93 | 72 |
+| `kdbl-nginx` | `0.1.70` | 0 / 1 | 0 / 82 | 180 | 191 |
 | `kdbl-oracle-client` | `0.1.70` | 0 / 1 | 0 / 11 | 102 | 89 |
-| `kdbl-pgbouncer` | `0.1.70` | 0 / 4 | 0 / 60 | 114 | 81 |
-| `kdbl-tunneld` | `0.1.70` | 0 / 1 | 0 / 11 | 108 | 99 |
+| `kdbl-pgbouncer` | `0.1.70` | 0 / 4 | 0 / 60 | 121 | 81 |
+| `kdbl-tunneld` | `0.1.70` | 0 / 1 | 0 / 11 | 109 | 99 |
 | `kdbl-ui` | `0.1.70` | 0 / 1 | 0 / 79 | 168 | 128 |
-| `kdbl-valkey` | `0.1.70` | 0 / 0 | 0 / 52 | 79 | 68 |
-| `kdbl-worker` | `0.1.70` | 0 / 1 | 0 / 79 | 155 | 115 |
-| `kdoc2-extractor` | `0.1.70` | 0 / 0 | 0 / 52 | 86 | 71 |
+| `kdbl-valkey` | `0.1.70` | 0 / 0 | 0 / 52 | 86 | 68 |
+| `kdbl-worker` | `0.1.70` | 0 / 1 | 0 / 79 | 169 | 117 |
+| `kdoc2-extractor` | `0.1.70` | 0 / 0 | 0 / 52 | 93 | 71 |
 | `kdoc2-extractor-cuda` | `0.1.70` | 0 / 0 | 0 / 0 | 49 | 14 |
-| `kgraph-enricher` | `0.1.70` | 0 / 0 | 0 / 53 | 86 | 74 |
+| `kgraph-enricher` | `0.1.70` | 0 / 0 | 0 / 53 | 93 | 74 |
 | `kgraph-enricher-cuda` | `0.1.70` | 0 / 0 | 0 / 0 | 57 | 8 |
-| `klex-extractor` | `0.1.70` | 0 / 1 | 0 / 94 | 201 | 179 |
+| `klex-extractor` | `0.1.70` | 0 / 1 | 0 / 94 | 208 | 179 |
 | `kmedia-extractor` | `0.1.70` | 0 / 4 | 0 / 161 | 358 | 252 |
 | `kmedia-extractor-cuda` | `0.1.70` | 0 / 0 | 0 / 0 | 177 | 20 |
 | `kvec-embedder` | `0.1.70` | 0 / 1 | 0 / 11 | 108 | 99 |
 | `kvec-embedder-cuda` | `0.1.70` | 0 / 0 | 0 / 0 | 44 | 14 |
-| `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 0 / 85 | 169 | 154 |
+| `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 0 / 85 | 176 | 154 |
 | `unlimited-ocr-extractor-cuda` | `0.1.70` | 0 / 0 | 4 / 1 | 65 | 16 |
-| `vlm-ocr-extractor` | `0.1.70` | 0 / 0 | 0 / 53 | 86 | 72 |
-| **Total** | | **0 / 16** | **4 / 937** | **2471** | **1816** |
+| `vlm-ocr-extractor` | `0.1.70` | 0 / 0 | 0 / 53 | 93 | 72 |
+| **Total** | | **0 / 16** | **4 / 937** | **2549** | **1818** |
 
 **Actionable (fixed version available — rebuild to clear): 0 critical, 4 high.**
 
