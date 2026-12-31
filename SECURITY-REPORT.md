@@ -1,4 +1,4 @@
-# Container security scan — 2026-12-30
+# Container security scan — 2026-12-31
 
 Scanned every image the published Helm chart `kdbl` **0.1.70** references on
 `ghcr.io/kdbl-consulting` — the release tag `0.1.70` plus the chart's pinned
@@ -8,31 +8,31 @@ infrastructure tags — with Trivy (OS + library, linux/amd64). Columns split
 
 | Image | Tag | Critical (fix / no-fix) | High (fix / no-fix) | Medium | Low |
 | --- | --- | --- | --- | --- | --- |
-| `cloud-extract-extractor` | `0.1.70` | 0 / 0 | 0 / 53 | 93 | 72 |
-| `kdbl-nginx` | `0.1.70` | 0 / 1 | 0 / 82 | 180 | 191 |
+| `cloud-extract-extractor` | `0.1.70` | 0 / 0 | 0 / 54 | 113 | 72 |
+| `kdbl-nginx` | `0.1.70` | 0 / 1 | 0 / 83 | 200 | 191 |
 | `kdbl-oracle-client` | `0.1.70` | 0 / 1 | 0 / 11 | 102 | 89 |
-| `kdbl-pgbouncer` | `0.1.70` | 0 / 4 | 0 / 60 | 121 | 81 |
-| `kdbl-tunneld` | `0.1.70` | 0 / 1 | 0 / 11 | 109 | 99 |
-| `kdbl-ui` | `0.1.70` | 0 / 1 | 0 / 79 | 168 | 128 |
-| `kdbl-valkey` | `0.1.70` | 0 / 0 | 0 / 52 | 86 | 68 |
-| `kdbl-worker` | `0.1.70` | 0 / 1 | 0 / 79 | 169 | 117 |
-| `kdoc2-extractor` | `0.1.70` | 0 / 0 | 0 / 52 | 93 | 71 |
+| `kdbl-pgbouncer` | `0.1.70` | 0 / 4 | 0 / 61 | 141 | 81 |
+| `kdbl-tunneld` | `0.1.70` | 0 / 1 | 0 / 11 | 117 | 99 |
+| `kdbl-ui` | `0.1.70` | 0 / 1 | 0 / 79 | 176 | 128 |
+| `kdbl-valkey` | `0.1.70` | 0 / 0 | 0 / 53 | 102 | 68 |
+| `kdbl-worker` | `0.1.70` | 0 / 1 | 0 / 79 | 177 | 117 |
+| `kdoc2-extractor` | `0.1.70` | 0 / 0 | 0 / 53 | 113 | 71 |
 | `kdoc2-extractor-cuda` | `0.1.70` | 0 / 0 | 0 / 0 | 49 | 14 |
-| `kgraph-enricher` | `0.1.70` | 0 / 0 | 0 / 53 | 93 | 74 |
+| `kgraph-enricher` | `0.1.70` | 0 / 0 | 0 / 54 | 113 | 74 |
 | `kgraph-enricher-cuda` | `0.1.70` | 0 / 0 | 0 / 0 | 57 | 8 |
-| `klex-extractor` | `0.1.70` | 0 / 1 | 0 / 94 | 208 | 179 |
-| `kmedia-extractor` | `0.1.70` | 0 / 4 | 0 / 161 | 358 | 252 |
+| `klex-extractor` | `0.1.70` | 0 / 1 | 0 / 95 | 229 | 179 |
+| `kmedia-extractor` | `0.1.70` | 0 / 4 | 0 / 161 | 367 | 252 |
 | `kmedia-extractor-cuda` | `0.1.70` | 0 / 0 | 0 / 0 | 177 | 20 |
-| `kvec-embedder` | `0.1.70` | 0 / 1 | 0 / 11 | 108 | 99 |
+| `kvec-embedder` | `0.1.70` | 0 / 1 | 0 / 11 | 116 | 99 |
 | `kvec-embedder-cuda` | `0.1.70` | 0 / 0 | 0 / 0 | 44 | 14 |
-| `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 0 / 85 | 176 | 154 |
+| `postgres-textsearch` | `18-pgvector-debian` | 0 / 1 | 0 / 86 | 196 | 154 |
 | `unlimited-ocr-extractor-cuda` | `0.1.70` | 0 / 0 | 4 / 1 | 65 | 16 |
-| `vlm-ocr-extractor` | `0.1.70` | 0 / 0 | 0 / 53 | 93 | 72 |
-| **Total** | | **0 / 16** | **4 / 937** | **2549** | **1818** |
+| `vlm-ocr-extractor` | `0.1.70` | 0 / 0 | 0 / 54 | 113 | 72 |
+| **Total** | | **0 / 16** | **4 / 946** | **2767** | **1818** |
 
 **Actionable (fixed version available — rebuild to clear): 0 critical, 4 high.**
 
-No upstream fix yet: 16 critical, 937 high (tracked; re-review at expiry).
+No upstream fix yet: 16 critical, 946 high (tracked; re-review at expiry).
 
 <details><summary>Image digests (what was scanned)</summary>
 
